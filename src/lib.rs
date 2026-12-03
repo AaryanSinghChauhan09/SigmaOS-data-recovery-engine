@@ -1,5 +1,5 @@
-// SPDX-License-Identifier: Apache-2.0
-//! SigmaOS-data-recovery-engine — SigmaOS data-recovery-engine component inspired by Linux Mint / Omarchy / Arch Linux.
+// SPDX-License-Identifier: GPL-3.0-or-later
+//! SigmaOS-data-recovery-engine — SigmaOS data-recovery-engine component SigmaOS-native component
 //!
 //! Ordered execution plan: validated steps executed fail-fast, first error aborts.
 //! Principles: single responsibility, fail-fast, defensive programming,
