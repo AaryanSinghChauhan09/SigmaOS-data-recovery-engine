@@ -1,6 +1,6 @@
 ---
 name: sigmaos-data-recovery-engine-maintenance
-description: Maintain SigmaOS-data-recovery-engine (system): GitHub description is a placeholder; component scope remains unclassified.
+description: "Maintain SigmaOS-data-recovery-engine (system): GitHub description is a placeholder; component scope remains unclassified."
 ---
 
 # SigmaOS-data-recovery-engine Maintenance & Parity Skill
