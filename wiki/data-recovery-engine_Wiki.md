@@ -1,6 +1,6 @@
 # SigmaOS-data-recovery-engine Component Wiki
 
-GitHub description is a placeholder; component scope remains unclassified
+Scaffold stub — consolidated into SigmaOS-data-protection
 
 ## Component contract
 

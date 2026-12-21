@@ -1,10 +1,10 @@
 # SigmaOS-data-recovery-engine
 
-GitHub description is a placeholder; component scope remains unclassified
+Scaffold stub — consolidated into SigmaOS-data-protection
 
 ## Overview
 
-`SigmaOS-data-recovery-engine` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-data-recovery-engine` — Scaffold stub — consolidated into SigmaOS-data-protection. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
