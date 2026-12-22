@@ -4,7 +4,7 @@ Scaffold stub — consolidated into SigmaOS-data-protection
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-data-recovery-engine`
 - **Maturity:** Implemented
 - **Language:** rust
 
